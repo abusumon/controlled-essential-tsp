@@ -1,0 +1,475 @@
+br17 explicit 50
+br17 explicit swap done (0.00s/descent)
+br17 explicit ins done (0.00s/descent)
+br17 explicit 2opt done (0.00s/descent)
+br17 explicit oropt done (0.00s/descent)
+  br17 explicit 0.1s
+ft53 explicit 50
+ft53 explicit swap done (0.00s/descent)
+ft53 explicit ins done (0.00s/descent)
+ft53 explicit 2opt done (0.00s/descent)
+ft53 explicit oropt done (0.00s/descent)
+  ft53 explicit 0.4s
+ft70 explicit 50
+ft70 explicit swap done (0.00s/descent)
+ft70 explicit ins done (0.00s/descent)
+ft70 explicit 2opt done (0.00s/descent)
+ft70 explicit oropt done (0.00s/descent)
+  ft70 explicit 0.7s
+ftv170 explicit 50
+ftv170 explicit swap done (0.01s/descent)
+ftv170 explicit ins done (0.03s/descent)
+ftv170 explicit 2opt done (0.04s/descent)
+ftv170 explicit oropt done (0.02s/descent)
+  ftv170 explicit 5.5s
+ftv33 explicit 50
+ftv33 explicit swap done (0.00s/descent)
+ftv33 explicit ins done (0.00s/descent)
+ftv33 explicit 2opt done (0.00s/descent)
+ftv33 explicit oropt done (0.00s/descent)
+  ftv33 explicit 0.2s
+ftv35 explicit 50
+ftv35 explicit swap done (0.00s/descent)
+ftv35 explicit ins done (0.00s/descent)
+ftv35 explicit 2opt done (0.00s/descent)
+ftv35 explicit oropt done (0.00s/descent)
+  ftv35 explicit 0.2s
+ftv38 explicit 50
+ftv38 explicit swap done (0.00s/descent)
+ftv38 explicit ins done (0.00s/descent)
+ftv38 explicit 2opt done (0.00s/descent)
+ftv38 explicit oropt done (0.00s/descent)
+  ftv38 explicit 0.2s
+ftv44 explicit 50
+ftv44 explicit swap done (0.00s/descent)
+ftv44 explicit ins done (0.00s/descent)
+ftv44 explicit 2opt done (0.00s/descent)
+ftv44 explicit oropt done (0.00s/descent)
+  ftv44 explicit 0.2s
+ftv47 explicit 50
+ftv47 explicit swap done (0.00s/descent)
+ftv47 explicit ins done (0.00s/descent)
+ftv47 explicit 2opt done (0.00s/descent)
+ftv47 explicit oropt done (0.00s/descent)
+  ftv47 explicit 0.3s
+ftv55 explicit 50
+ftv55 explicit swap done (0.00s/descent)
+ftv55 explicit ins done (0.00s/descent)
+ftv55 explicit 2opt done (0.00s/descent)
+ftv55 explicit oropt done (0.00s/descent)
+  ftv55 explicit 0.3s
+ftv64 explicit 50
+ftv64 explicit swap done (0.00s/descent)
+ftv64 explicit ins done (0.00s/descent)
+ftv64 explicit 2opt done (0.00s/descent)
+ftv64 explicit oropt done (0.00s/descent)
+  ftv64 explicit 0.5s
+ftv70 explicit 50
+ftv70 explicit swap done (0.00s/descent)
+ftv70 explicit ins done (0.00s/descent)
+ftv70 explicit 2opt done (0.00s/descent)
+ftv70 explicit oropt done (0.00s/descent)
+  ftv70 explicit 0.7s
+kro124p explicit 50
+kro124p explicit swap done (0.00s/descent)
+kro124p explicit ins done (0.01s/descent)
+kro124p explicit 2opt done (0.01s/descent)
+kro124p explicit oropt done (0.01s/descent)
+  kro124p explicit 1.9s
+p43 explicit 50
+p43 explicit swap done (0.00s/descent)
+p43 explicit ins done (0.00s/descent)
+p43 explicit 2opt done (0.00s/descent)
+p43 explicit oropt done (0.00s/descent)
+  p43 explicit 0.3s
+rbg323 explicit 50
+rbg323 explicit swap done (0.06s/descent)
+rbg323 explicit ins done (0.11s/descent)
+rbg323 explicit 2opt done (0.25s/descent)
+rbg323 explicit oropt done (0.21s/descent)
+  rbg323 explicit 33.2s
+rbg358 explicit 50
+rbg358 explicit swap done (0.09s/descent)
+rbg358 explicit ins done (0.21s/descent)
+rbg358 explicit 2opt done (0.35s/descent)
+rbg358 explicit oropt done (0.15s/descent)
+  rbg358 explicit 41.8s
+rbg403 explicit 50
+rbg403 explicit swap done (0.11s/descent)
+rbg403 explicit ins done (0.18s/descent)
+rbg403 explicit 2opt done (0.47s/descent)
+rbg403 explicit oropt done (0.11s/descent)
+  rbg403 explicit 47.2s
+rbg443 explicit 50
+rbg443 explicit swap done (0.08s/descent)
+rbg443 explicit ins done (0.20s/descent)
+rbg443 explicit 2opt done (0.68s/descent)
+rbg443 explicit oropt done (0.15s/descent)
+  rbg443 explicit 58.3s
+ry48p explicit 50
+ry48p explicit swap done (0.00s/descent)
+ry48p explicit ins done (0.00s/descent)
+ry48p explicit 2opt done (0.00s/descent)
+ry48p explicit oropt done (0.00s/descent)
+  ry48p explicit 0.2s
+eil51 euc 50
+eil51 euc swap done (0.00s/descent)
+eil51 euc ins done (0.00s/descent)
+eil51 euc 2opt done (0.00s/descent)
+eil51 euc oropt done (0.00s/descent)
+  eil51 euc 0.3s
+berlin52 euc 50
+berlin52 euc swap done (0.00s/descent)
+berlin52 euc ins done (0.00s/descent)
+berlin52 euc 2opt done (0.00s/descent)
+berlin52 euc oropt done (0.00s/descent)
+  berlin52 euc 0.4s
+st70 euc 50
+st70 euc swap done (0.00s/descent)
+st70 euc ins done (0.00s/descent)
+st70 euc 2opt done (0.00s/descent)
+st70 euc oropt done (0.00s/descent)
+  st70 euc 0.6s
+kroA100 euc 50
+kroA100 euc swap done (0.01s/descent)
+kroA100 euc ins done (0.01s/descent)
+kroA100 euc 2opt done (0.00s/descent)
+kroA100 euc oropt done (0.01s/descent)
+  kroA100 euc 1.5s
+bier127 euc 50
+bier127 euc swap done (0.01s/descent)
+bier127 euc ins done (0.02s/descent)
+bier127 euc 2opt done (0.01s/descent)
+bier127 euc oropt done (0.03s/descent)
+  bier127 euc 3.4s
+ch150 euc 50
+ch150 euc swap done (0.02s/descent)
+ch150 euc ins done (0.02s/descent)
+ch150 euc 2opt done (0.01s/descent)
+ch150 euc oropt done (0.03s/descent)
+  ch150 euc 4.0s
+pr152 euc 50
+pr152 euc swap done (0.01s/descent)
+pr152 euc ins done (0.04s/descent)
+pr152 euc 2opt done (0.01s/descent)
+pr152 euc oropt done (0.03s/descent)
+  pr152 euc 4.4s
+rat195 euc 50
+rat195 euc swap done (0.03s/descent)
+rat195 euc ins done (0.05s/descent)
+rat195 euc 2opt done (0.01s/descent)
+rat195 euc oropt done (0.06s/descent)
+  rat195 euc 7.7s
+kroA200 euc 50
+kroA200 euc swap done (0.05s/descent)
+kroA200 euc ins done (0.06s/descent)
+kroA200 euc 2opt done (0.02s/descent)
+kroA200 euc oropt done (0.06s/descent)
+  kroA200 euc 9.9s
+pr226 euc 50
+pr226 euc swap done (0.04s/descent)
+pr226 euc ins done (0.15s/descent)
+pr226 euc 2opt done (0.03s/descent)
+pr226 euc oropt done (0.09s/descent)
+  pr226 euc 15.5s
+a280 euc 50
+a280 euc swap done (0.07s/descent)
+a280 euc ins done (0.12s/descent)
+a280 euc 2opt done (0.04s/descent)
+a280 euc oropt done (0.12s/descent)
+  a280 euc 17.3s
+pr299 euc 50
+pr299 euc swap done (0.09s/descent)
+pr299 euc ins done (0.14s/descent)
+pr299 euc 2opt done (0.04s/descent)
+pr299 euc oropt done (0.16s/descent)
+  pr299 euc 21.7s
+lin318 euc 50
+lin318 euc swap done (0.13s/descent)
+lin318 euc ins done (0.20s/descent)
+lin318 euc 2opt done (0.06s/descent)
+lin318 euc oropt done (0.21s/descent)
+  lin318 euc 29.7s
+pr439 euc 50
+pr439 euc swap done (0.20s/descent)
+pr439 euc ins done (0.32s/descent)
+pr439 euc 2opt done (0.09s/descent)
+pr439 euc oropt done (0.41s/descent)
+  pr439 euc 50.9s
+d493 euc 50
+d493 euc swap done (0.38s/descent)
+d493 euc ins done (0.56s/descent)
+d493 euc 2opt done (0.16s/descent)
+d493 euc oropt done (0.47s/descent)
+  d493 euc 78.5s
+u574 euc 20
+u574 euc swap done (0.42s/descent)
+u574 euc ins done (0.65s/descent)
+u574 euc 2opt done (0.15s/descent)
+u574 euc oropt done (0.59s/descent)
+  u574 euc 36.3s
+rat575 euc 20
+rat575 euc swap done (0.46s/descent)
+rat575 euc ins done (0.85s/descent)
+rat575 euc 2opt done (0.23s/descent)
+rat575 euc oropt done (1.00s/descent)
+  rat575 euc 50.9s
+p654 euc 20
+p654 euc swap done (0.94s/descent)
+p654 euc ins done (1.31s/descent)
+p654 euc 2opt done (0.26s/descent)
+p654 euc oropt done (1.22s/descent)
+  p654 euc 74.7s
+u724 euc 20
+u724 euc swap done (0.86s/descent)
+u724 euc ins done (1.09s/descent)
+u724 euc 2opt done (0.33s/descent)
+u724 euc oropt done (1.69s/descent)
+  u724 euc 79.5s
+rat783 euc 20
+rat783 euc swap done (1.17s/descent)
+rat783 euc ins done (1.88s/descent)
+rat783 euc 2opt done (0.42s/descent)
+rat783 euc oropt done (2.05s/descent)
+  rat783 euc 111.0s
+pr1002 euc 20
+pr1002 euc swap done (1.88s/descent)
+pr1002 euc ins done (1.80s/descent)
+pr1002 euc 2opt done (0.63s/descent)
+pr1002 euc oropt done (2.70s/descent)
+  pr1002 euc 140.1s
+u1060 euc 20
+u1060 euc swap done (2.39s/descent)
+u1060 euc ins done (1.85s/descent)
+u1060 euc 2opt done (0.44s/descent)
+u1060 euc oropt done (1.89s/descent)
+  u1060 euc 131.7s
+vm1084 euc 20
+vm1084 euc swap done (1.72s/descent)
+vm1084 euc ins done (3.17s/descent)
+vm1084 euc 2opt done (0.48s/descent)
+vm1084 euc oropt done (2.10s/descent)
+  vm1084 euc 149.4s
+pcb1173 euc 20
+pcb1173 euc swap done (1.94s/descent)
+pcb1173 euc ins done (2.23s/descent)
+pcb1173 euc 2opt done (0.60s/descent)
+pcb1173 euc oropt done (2.47s/descent)
+  pcb1173 euc 144.9s
+d1291 euc 20
+d1291 euc swap done (2.38s/descent)
+d1291 euc ins done (3.39s/descent)
+d1291 euc 2opt done (0.72s/descent)
+d1291 euc oropt done (3.05s/descent)
+  d1291 euc 191.0s
+rl1304 euc 20
+rl1304 euc swap done (2.60s/descent)
+rl1304 euc ins done (4.21s/descent)
+rl1304 euc 2opt done (0.74s/descent)
+rl1304 euc oropt done (3.62s/descent)
+  rl1304 euc 223.3s
+rl1323 euc 20
+rl1323 euc swap done (2.60s/descent)
+rl1323 euc ins done (4.32s/descent)
+rl1323 euc 2opt done (0.80s/descent)
+rl1323 euc oropt done (3.23s/descent)
+  rl1323 euc 219.0s
+nrw1379 euc 20
+nrw1379 euc swap done (2.94s/descent)
+nrw1379 euc ins done (2.54s/descent)
+nrw1379 euc 2opt done (0.77s/descent)
+nrw1379 euc oropt done (3.42s/descent)
+  nrw1379 euc 193.5s
+fl1400 euc 20
+fl1400 euc swap done (2.08s/descent)
+fl1400 euc ins done (3.14s/descent)
+fl1400 euc 2opt done (0.75s/descent)
+fl1400 euc oropt done (3.41s/descent)
+  fl1400 euc 187.8s
+u1432 euc 20
+u1432 euc swap done (3.45s/descent)
+u1432 euc ins done (2.69s/descent)
+u1432 euc 2opt done (0.80s/descent)
+u1432 euc oropt done (3.58s/descent)
+  u1432 euc 210.3s
+eil51 man 50
+eil51 man swap done (0.00s/descent)
+eil51 man ins done (0.00s/descent)
+eil51 man 2opt done (0.00s/descent)
+eil51 man oropt done (0.00s/descent)
+  eil51 man 0.2s
+berlin52 man 50
+berlin52 man swap done (0.00s/descent)
+berlin52 man ins done (0.00s/descent)
+berlin52 man 2opt done (0.00s/descent)
+berlin52 man oropt done (0.00s/descent)
+  berlin52 man 0.2s
+st70 man 50
+st70 man swap done (0.00s/descent)
+st70 man ins done (0.00s/descent)
+st70 man 2opt done (0.00s/descent)
+st70 man oropt done (0.00s/descent)
+  st70 man 0.5s
+kroA100 man 50
+kroA100 man swap done (0.00s/descent)
+kroA100 man ins done (0.01s/descent)
+kroA100 man 2opt done (0.00s/descent)
+kroA100 man oropt done (0.01s/descent)
+  kroA100 man 1.1s
+bier127 man 50
+bier127 man swap done (0.01s/descent)
+bier127 man ins done (0.01s/descent)
+bier127 man 2opt done (0.00s/descent)
+bier127 man oropt done (0.01s/descent)
+  bier127 man 1.8s
+ch150 man 50
+ch150 man swap done (0.01s/descent)
+ch150 man ins done (0.02s/descent)
+ch150 man 2opt done (0.01s/descent)
+ch150 man oropt done (0.02s/descent)
+  ch150 man 3.3s
+pr152 man 50
+pr152 man swap done (0.01s/descent)
+pr152 man ins done (0.02s/descent)
+pr152 man 2opt done (0.01s/descent)
+pr152 man oropt done (0.02s/descent)
+  pr152 man 3.0s
+rat195 man 50
+rat195 man swap done (0.02s/descent)
+rat195 man ins done (0.03s/descent)
+rat195 man 2opt done (0.01s/descent)
+rat195 man oropt done (0.04s/descent)
+  rat195 man 5.3s
+kroA200 man 50
+kroA200 man swap done (0.02s/descent)
+kroA200 man ins done (0.04s/descent)
+kroA200 man 2opt done (0.01s/descent)
+kroA200 man oropt done (0.04s/descent)
+  kroA200 man 5.7s
+pr226 man 50
+pr226 man swap done (0.02s/descent)
+pr226 man ins done (0.08s/descent)
+pr226 man 2opt done (0.01s/descent)
+pr226 man oropt done (0.05s/descent)
+  pr226 man 8.0s
+a280 man 50
+a280 man swap done (0.03s/descent)
+a280 man ins done (0.07s/descent)
+a280 man 2opt done (0.02s/descent)
+a280 man oropt done (0.07s/descent)
+  a280 man 9.4s
+pr299 man 50
+pr299 man swap done (0.04s/descent)
+pr299 man ins done (0.08s/descent)
+pr299 man 2opt done (0.03s/descent)
+pr299 man oropt done (0.08s/descent)
+  pr299 man 11.7s
+lin318 man 50
+lin318 man swap done (0.04s/descent)
+lin318 man ins done (0.10s/descent)
+lin318 man 2opt done (0.05s/descent)
+lin318 man oropt done (0.11s/descent)
+  lin318 man 14.8s
+pr439 man 50
+pr439 man swap done (0.09s/descent)
+pr439 man ins done (0.19s/descent)
+pr439 man 2opt done (0.06s/descent)
+pr439 man oropt done (0.20s/descent)
+  pr439 man 27.1s
+d493 man 50
+d493 man swap done (0.17s/descent)
+d493 man ins done (0.25s/descent)
+d493 man 2opt done (0.08s/descent)
+d493 man oropt done (0.28s/descent)
+  d493 man 39.3s
+u574 man 20
+u574 man swap done (0.23s/descent)
+u574 man ins done (0.34s/descent)
+u574 man 2opt done (0.11s/descent)
+u574 man oropt done (0.39s/descent)
+  u574 man 21.6s
+rat575 man 20
+rat575 man swap done (0.22s/descent)
+rat575 man ins done (0.38s/descent)
+rat575 man 2opt done (0.15s/descent)
+rat575 man oropt done (0.41s/descent)
+  rat575 man 23.1s
+p654 man 20
+p654 man swap done (0.20s/descent)
+p654 man ins done (0.48s/descent)
+p654 man 2opt done (0.14s/descent)
+p654 man oropt done (0.66s/descent)
+  p654 man 29.6s
+u724 man 20
+u724 man swap done (0.41s/descent)
+u724 man ins done (0.61s/descent)
+u724 man 2opt done (0.25s/descent)
+u724 man oropt done (0.60s/descent)
+  u724 man 37.8s
+rat783 man 20
+rat783 man swap done (0.46s/descent)
+rat783 man ins done (0.75s/descent)
+rat783 man 2opt done (0.29s/descent)
+rat783 man oropt done (0.85s/descent)
+  rat783 man 47.2s
+pr1002 man 20
+pr1002 man swap done (0.66s/descent)
+pr1002 man ins done (1.06s/descent)
+pr1002 man 2opt done (0.40s/descent)
+pr1002 man oropt done (1.22s/descent)
+  pr1002 man 66.9s
+u1060 man 20
+u1060 man swap done (0.73s/descent)
+u1060 man ins done (1.22s/descent)
+u1060 man 2opt done (0.37s/descent)
+u1060 man oropt done (1.51s/descent)
+  u1060 man 76.7s
+vm1084 man 20
+vm1084 man swap done (0.85s/descent)
+vm1084 man ins done (2.39s/descent)
+vm1084 man 2opt done (0.43s/descent)
+vm1084 man oropt done (1.67s/descent)
+  vm1084 man 106.7s
+pcb1173 man 20
+pcb1173 man swap done (0.98s/descent)
+pcb1173 man ins done (1.92s/descent)
+pcb1173 man 2opt done (0.55s/descent)
+pcb1173 man oropt done (1.88s/descent)
+  pcb1173 man 106.5s
+d1291 man 20
+d1291 man swap done (0.96s/descent)
+d1291 man ins done (1.82s/descent)
+d1291 man 2opt done (0.59s/descent)
+d1291 man oropt done (2.27s/descent)
+  d1291 man 112.8s
+rl1304 man 20
+rl1304 man swap done (0.90s/descent)
+rl1304 man ins done (3.27s/descent)
+rl1304 man 2opt done (0.89s/descent)
+rl1304 man oropt done (2.90s/descent)
+  rl1304 man 159.4s
+rl1323 man 20
+rl1323 man swap done (1.01s/descent)
+rl1323 man ins done (2.51s/descent)
+rl1323 man 2opt done (0.64s/descent)
+rl1323 man oropt done (2.68s/descent)
+  rl1323 man 136.8s
+nrw1379 man 20
+nrw1379 man swap done (1.63s/descent)
+nrw1379 man ins done (2.46s/descent)
+nrw1379 man 2opt done (0.78s/descent)
+nrw1379 man oropt done (2.85s/descent)
+  nrw1379 man 154.5s
+fl1400 man 20
+fl1400 man swap done (1.49s/descent)
+fl1400 man ins done (2.35s/descent)
+fl1400 man 2opt done (0.65s/descent)
+fl1400 man oropt done (2.69s/descent)
+  fl1400 man 143.7s
+u1432 man 20
+u1432 man swap done (0.71s/descent)
+u1432 man ins done (1.79s/descent)
+u1432 man 2opt done (0.73s/descent)
+u1432 man oropt done (1.81s/descent)
+  u1432 man 101.0s
+ALLDONE

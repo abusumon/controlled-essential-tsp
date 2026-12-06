@@ -1,0 +1,2 @@
+wrote 728 values to D:/Sumon/Research/Aziz Sir/Final Thesis/controlled-essential-tsp/results/extensions/verify_session4_values.csv
+compared with extensions.py outputs: 604 checks, 0 mismatch(es)

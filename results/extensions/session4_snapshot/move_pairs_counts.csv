@@ -1,0 +1,7 @@
+exp,a,b,k,a_better,ties,b_better
+E1R_euc,C_oropt,C_2opt,30,13,0,17
+E1R_euc,C_ins,C_2opt,30,11,0,19
+E1R_euc,C_oropt,C_ins,30,18,10,2
+E17_atsp_random,C_oropt,C_2opt,19,17,1,1
+E17_atsp_random,C_ins,C_2opt,19,16,1,2
+E17_atsp_random,C_oropt,C_ins,19,16,1,2

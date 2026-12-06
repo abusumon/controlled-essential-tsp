@@ -1,0 +1,6 @@
+move,k,wins,ties,losses
+swap,30,24,6,0
+ins,30,27,3,0
+2opt,30,30,0,0
+rev,30,29,1,0
+oropt,30,28,2,0

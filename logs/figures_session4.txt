@@ -1,0 +1,5 @@
+D:/Sumon/Research/Aziz Sir/Final Thesis/controlled-essential-tsp/figures/fig_corrlen_vs_theory.png
+D:/Sumon/Research/Aziz Sir/Final Thesis/controlled-essential-tsp/figures/fig_landscape_replicate.png
+D:/Sumon/Research/Aziz Sir/Final Thesis/controlled-essential-tsp/figures/fig_landscape_corrlen.png
+D:/Sumon/Research/Aziz Sir/Final Thesis/controlled-essential-tsp/figures/fig_exceptions_residual.png slope=0.356 largest residuals: p654 +1.04, fl1400 +1.04, pr226 +0.61, pr152 +0.49, rl1304 +0.08
+D:/Sumon/Research/Aziz Sir/Final Thesis/controlled-essential-tsp/figures/fig_atsp_oropt_vs_asym.png

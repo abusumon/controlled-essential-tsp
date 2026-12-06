@@ -1,0 +1,43 @@
+﻿build start 11/30/2026 02:08:59
+kroA100 float          move=0 tested=19798 maxerr=1.11e-10 OK
+kroA100 float          move=1 tested=19407 maxerr=2.33e-10 OK
+kroA100 float          move=2 tested=19787 maxerr=1.84e-10 OK
+kroA100 float          move=3 tested=19781 maxerr=9.91e-11 OK
+kroA100 float          move=8 tested=19009 maxerr=1.31e-10 OK
+kroA100 euc            move=0 tested=19797 maxerr=0 OK
+kroA100 euc            move=1 tested=19376 maxerr=0 OK
+kroA100 euc            move=2 tested=19816 maxerr=0 OK
+kroA100 euc            move=3 tested=19797 maxerr=0 OK
+kroA100 euc            move=8 tested=18965 maxerr=0 OK
+kroA100 man            move=0 tested=19785 maxerr=0 OK
+kroA100 man            move=1 tested=19361 maxerr=0 OK
+kroA100 man            move=2 tested=19810 maxerr=0 OK
+kroA100 man            move=3 tested=19782 maxerr=0 OK
+kroA100 man            move=8 tested=18982 maxerr=0 OK
+pr226 man              move=0 tested=19896 maxerr=0 OK
+pr226 man              move=1 tested=19735 maxerr=0 OK
+pr226 man              move=2 tested=19902 maxerr=0 OK
+pr226 man              move=3 tested=19913 maxerr=0 OK
+pr226 man              move=8 tested=19540 maxerr=0 OK
+ftv33 atsp             move=0 tested=19370 maxerr=0 OK
+ftv33 atsp             move=1 tested=18232 maxerr=0 OK
+ftv33 atsp             move=2 tested=19371 maxerr=0 OK
+ftv33 atsp             move=3 tested=19407 maxerr=0 OK
+ftv33 atsp             move=8 tested=17146 maxerr=0 OK
+rbg323 atsp            move=0 tested=19932 maxerr=0 OK
+rbg323 atsp            move=1 tested=19813 maxerr=0 OK
+rbg323 atsp            move=2 tested=19942 maxerr=0 OK
+rbg323 atsp            move=3 tested=19949 maxerr=0 OK
+rbg323 atsp            move=8 tested=19703 maxerr=0 OK
+br17 atsp              move=0 tested=18842 maxerr=0 OK
+br17 atsp              move=1 tested=16421 maxerr=0 OK
+br17 atsp              move=2 tested=18617 maxerr=0 OK
+br17 atsp              move=3 tested=18681 maxerr=0 OK
+br17 atsp              move=8 tested=14458 maxerr=0 OK
+ATSP 2opt internal essential arc blocks: OK
+ATSP rev internal essential arc blocks: OK
+ATSP 2opt away from essential arc allowed: OK
+symmetric 2opt ignores internal arc (old rule): OK
+ALL TESTS PASSED
+regression: 16 files compared, 0 differ -> PASS
+build end 11/30/2026 02:12:11

@@ -1,0 +1,5 @@
+move,k,fcm_better,ties,random_better
+C_swap,30,30,0,0
+C_ins,30,30,0,0
+C_2opt,30,28,2,0
+C_oropt,30,28,2,0

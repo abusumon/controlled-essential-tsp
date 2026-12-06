@@ -1,0 +1,3 @@
+move,k,ties_variant_better,tie,strict_better,median_rel_diff_pct
+2opt,30,1,29,0,0.21725702329673524
+ins,30,1,29,0,0.1548974538265746

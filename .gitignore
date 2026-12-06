@@ -12,3 +12,7 @@ __pycache__/
 .vscode/
 .history/
 manuscript/
+
+.tmp/
+literature/
+tools/

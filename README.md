@@ -182,6 +182,15 @@ The flowchart is drawn with Graphviz: `dot -Tpng figures/fig1_flowchart.dot -o f
 
 ---
 
+## Appendix
+
+The appendix of the paper is available as a separate document:
+
+- [`appendix/appendix.pdf`](appendix/appendix.pdf): algorithms (A1 to A8), supplementary tables (B1 to B20: per-instance results of every experiment) and supplementary figures (C1 to C5).
+- [`appendix/appendix.tex`](appendix/appendix.tex): LaTeX source. Numbers that refer to the main text (equations, Algorithm 1, main tables and figures) are resolved from `manuscript/paper/main.aux` through the `xr-hyper` package, so compile `manuscript/paper/main.tex` first.
+
+---
+
 ## References
 
 - Abu Doush, I., Al-Khatib, R. M., Alotaibi, B., & Alhatamleh, S. (2026). Essential mutation framework for solving travelling salesman problem. *Cluster Computing, 29*, 49. https://doi.org/10.1007/s10586-025-05789-w

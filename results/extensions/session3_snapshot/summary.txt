@@ -1,0 +1,270 @@
+E17 ATSP random start: median gap to optimum (%)
+var      C_2opt  C_ins  C_oropt  C_rev  C_swap  EM_2opt  EM_ins  EM_oropt  EM_rev  EM_swap
+inst                                                                                      
+br17        0.0    7.7      0.0    0.0     7.7      0.0     0.0       0.0     0.0      0.0
+ft53       88.4   27.2     18.3   95.1    53.2     81.9    25.5      18.6    73.9     53.3
+ft70       35.7   10.9      5.6   35.5    17.6     28.5    10.1       8.9    30.7     18.2
+ftv170    321.7  109.8     64.2  313.6   170.2    312.7   131.5     147.8   314.2    184.4
+ftv33      57.9   24.7     18.4   54.7    36.7     51.3    20.5      14.4    46.0     33.5
+ftv35      54.7   21.2     13.6   60.3    37.4     52.1    15.4      12.0    45.6     30.9
+ftv38      56.8   21.4     15.6   56.8    38.1     52.5    15.8      15.1    50.2     31.7
+ftv44      82.9   24.7     18.8   77.3    47.1     67.2    23.8      17.3    65.3     37.3
+ftv47      85.4   27.1     16.2   87.3    47.7     71.9    20.9      15.0    71.3     39.1
+ftv55     109.8   39.1     21.5  107.7    62.1     95.7    33.5      23.9    88.7     54.7
+ftv64     124.4   39.3     24.2  123.2    71.9    108.8    38.7      31.0   108.1     62.3
+ftv70     138.9   46.8     26.2  129.7    77.8    117.9    43.0      34.8   122.4     73.0
+kro124p    70.4   34.6     17.7   73.0    63.7     88.3    42.9      34.7    85.6     67.2
+p43         0.3    1.1      0.5    0.2     1.7      0.3     0.8       0.5     0.3      1.1
+rbg323    186.6   30.7     25.6  186.2    29.7    143.6   105.6      89.3   143.4     72.4
+rbg358    254.0   45.0     45.6  259.1    39.9    200.6   163.0     136.8   199.4    107.1
+rbg403    102.3    6.9     15.8  102.2    12.5     78.6    68.8      59.4    79.3     47.1
+rbg443    101.1    9.3     21.3  101.5    12.1     77.6    71.7      62.6    78.8     50.8
+ry48p      19.4   15.6     10.1   19.6    36.6     25.4    13.8      10.6    27.7     32.1
+
+E17 C_oropt vs C_2opt: {'C_oropt better': 17, 'tie': 1, 'C_2opt better': 1}
+
+E17 C_ins vs C_2opt: {'C_ins better': 16, 'C_2opt better': 2, 'tie': 1}
+
+E17 C_oropt vs C_ins: {'C_oropt better': 16, 'C_ins better': 2, 'tie': 1}
+
+E17 controlled vs EM (swap): {'tie': 9, 'EM_swap better': 5, 'C_swap better': 5}
+
+E17 controlled vs EM (ins): {'tie': 9, 'C_ins better': 6, 'EM_ins better': 4}
+
+E17 controlled vs EM (2opt): {'tie': 9, 'EM_2opt better': 9, 'C_2opt better': 1}
+
+E17 controlled vs EM (rev): {'EM_rev better': 13, 'tie': 4, 'C_rev better': 2}
+
+E17 controlled vs EM (oropt): {'tie': 10, 'C_oropt better': 9}
+
+E17 or-opt advantage vs asym_raw: Spearman rho=0.00 p=0.989 (k=19)
+
+E17 or-opt advantage vs asym_eff: Spearman rho=0.54 p=0.0161 (k=19)
+
+E17 or-opt advantage vs n: Spearman rho=0.72 p=0.000479 (k=19)
+
+E17 or-opt advantage vs asym_eff, controlling for n: partial Spearman (rank residuals) rho=0.39 p=0.11 (k=19)
+
+E17 ATSP k-medoids start: median gap (%)
+var      C_2opt  C_ins  C_oropt  C_rev  C_swap
+inst                                          
+br17        0.0    0.0      0.0    0.0     0.0
+ft53       37.0   16.9     16.0   37.0    26.6
+ft70       19.7    8.1      6.2   18.3    13.1
+ftv170     98.2   44.6     36.3  104.1    75.0
+ftv33      28.5   15.1     16.1   27.4    29.2
+ftv35      28.5   14.0     15.5   26.5    24.6
+ftv38      28.2   12.3     14.7   28.4    23.9
+ftv44      40.1   17.9     16.5   40.8    31.5
+ftv47      49.8   15.7     14.9   41.8    34.3
+ftv55      62.7   26.8     18.6   56.9    43.1
+ftv64      65.0   24.9     22.2   65.0    44.4
+ftv70      64.1   24.5     22.0   63.7    45.5
+kro124p    38.8   20.2     17.0   36.6    33.6
+p43         0.2    0.7      0.4    0.2     0.9
+rbg323    170.0   29.0     22.9  169.3    29.8
+rbg358    241.4   42.2     43.9  235.4    42.3
+rbg403     95.7    7.1     15.1   95.6    12.5
+rbg443     96.4    8.4     20.0   95.8    11.8
+ry48p      14.3   12.1     10.2   12.9    23.4
+
+E1R winners: {'C_swap': 14, 'C_oropt': 8, 'C_rev': 5, 'C_2opt': 3}
+
+E1R median gap (%)
+var       C_2opt   C_ins  C_oropt   C_rev  C_swap  EM_2opt  EM_ins  EM_oropt  EM_rev  EM_swap
+inst                                                                                         
+a280       158.6   110.8     91.5   159.1   171.4    393.4   263.6     246.6   400.2    295.7
+berlin52     9.3    17.4     14.7     8.5    33.0     13.2    18.0      16.3    12.3     34.5
+bier127      9.7    25.1     20.5    11.4    58.7     83.4    36.2      43.9    79.8     58.2
+ch150       28.0    37.1     32.4    25.5    91.6    163.1    71.3      83.6   167.1    107.9
+d1291      995.2  1067.8   1072.4  1001.4   670.1   1906.5  1997.2    1753.0  1909.1   1945.3
+d493       257.9   181.6    175.0   259.0   171.7    494.0   462.2     373.5   495.5    392.5
+eil51        5.6    12.4     12.7     6.6    32.4      9.7    10.7      15.4     8.6     31.3
+fl1400    1475.8  1946.4   1559.9  1474.2  1644.4   4010.2  4298.6    3470.0  4007.1   4163.9
+kroA100      7.5    36.9     26.7     8.3    93.5     81.6    45.9      48.7    83.0     94.3
+kroA200     74.7    63.4     47.4    70.5   135.9    263.0   146.3     147.0   270.5    217.4
+lin318     205.4   141.8    109.6   203.6   189.3    472.5   343.3     297.5   468.9    342.2
+nrw1379    671.1   750.0    723.4   670.8   458.1   1350.3  1427.4    1227.3  1346.4   1431.4
+p654       752.4  1018.0    692.3   757.2  1077.8   2194.1  2158.7    1538.0  2202.0   1816.4
+pcb1173    672.2   717.1    722.6   673.3   440.6   1304.6  1375.3    1184.8  1313.7   1326.4
+pr1002     637.2   664.4    666.6   638.7   438.8   1260.9  1300.5    1106.2  1257.7   1208.8
+pr152       19.4    84.4     47.1    18.1   216.7    262.9   147.3     125.6   261.8    259.5
+pr226      127.3   169.0     92.0   126.0   340.4    542.7   357.3     286.4   552.8    470.7
+pr299      185.5   137.5    100.0   188.3   189.7    467.0   324.6     287.0   470.4    354.3
+pr439      331.8   248.1    201.1   333.7   270.9    669.6   596.6     473.5   669.3    521.5
+rat195      61.0    48.2     43.3    61.4   105.4    220.4   113.6     125.6   219.0    165.9
+rat575     343.5   274.6    268.0   340.7   229.0    681.5   650.9     518.9   679.4    555.1
+rat783     467.1   438.7    450.4   467.2   320.7    929.8   927.6     756.4   929.3    837.9
+rl1304    1077.2  1172.4   1158.3  1077.3   722.4   2048.2  2179.3    1889.2  2053.2   2131.0
+rl1323    1020.4  1125.4   1097.2  1023.2   707.1   2007.0  2103.7    1816.8  2005.2   2082.4
+st70         8.1    30.3     17.5     6.9    66.0     27.3    26.7      23.0    24.5     60.6
+u1060      706.3   785.9    745.6   703.4   513.0   1465.7  1538.5    1274.1  1471.8   1446.0
+u1432      700.4   784.7    763.6   699.4   473.3   1418.1  1500.7    1304.6  1424.8   1510.9
+u574       393.2   311.4    303.5   395.1   273.4    771.4   742.9     594.3   775.0    630.0
+u724       471.7   425.9    444.2   475.4   334.9    940.9   934.4     769.4   934.1    812.9
+vm1084     887.6   953.7    942.5   888.1   647.0   1822.0  1909.8    1602.1  1836.9   1787.1
+
+E1R C_oropt vs C_2opt: {'C_2opt better': 17, 'C_oropt better': 13}
+
+E1R controlled vs EM (swap): {'C_swap better': 24, 'tie': 6}
+
+E1R controlled vs EM (ins): {'C_ins better': 27, 'tie': 3}
+
+E1R controlled vs EM (2opt): {'C_2opt better': 30}
+
+E1R controlled vs EM (rev): {'C_rev better': 29, 'tie': 1}
+
+E1R controlled vs EM (oropt): {'C_oropt better': 28, 'tie': 2}
+
+E1R controlled vs EM (swap): wins/ties/losses = 24/6/0 (k=30 instances)
+
+E1R controlled vs EM (ins): wins/ties/losses = 27/3/0 (k=30 instances)
+
+E1R controlled vs EM (2opt): wins/ties/losses = 30/0/0 (k=30 instances)
+
+E1R controlled vs EM (rev): wins/ties/losses = 29/1/0 (k=30 instances)
+
+E1R controlled vs EM (oropt): wins/ties/losses = 28/2/0 (k=30 instances)
+
+E15 summary (median over instances and runs)
+                          final_gap  init_gap   k
+exp             var                              
+E15_fcm_index   C_2opt         19.8      97.1  30
+                C_ins          23.2      97.1  30
+                C_oropt        97.2     379.3   5
+                C_swap        110.9     379.3   5
+E15_fcm_relabel C_2opt        105.9     393.0  30
+                C_ins          51.2     393.0  30
+                C_oropt       355.2     672.2   4
+                C_swap        158.0     672.2   4
+E15_fcm_shuffle C_2opt        102.7     383.0  30
+                C_ins          53.1     383.0  30
+                C_oropt        51.4     383.0  30
+                C_swap         80.6     383.0  30
+E1R_euc         C_2opt        337.3    1594.2  30
+                C_ins         262.8    1594.2  30
+                C_oropt       239.1    1594.2  30
+                C_rev         337.0    1594.2  30
+                C_swap        273.3    1594.2  30
+                EM_2opt       676.2    1594.2  30
+                EM_ins        628.6    1594.2  30
+                EM_oropt      500.7    1594.2  30
+                EM_rev        676.4    1594.2  30
+                EM_swap       536.4    1594.2  30
+
+E15 C_2opt index_vs_relabel: {'index better': 22, 'tie': 8}
+
+E15 C_2opt index_vs_random: {'index better': 28, 'tie': 2}
+
+E15 C_2opt relabel_vs_random: {'relabel better': 27, 'tie': 3}
+
+E15 C_ins index_vs_relabel: {'index better': 22, 'tie': 8}
+
+E15 C_ins index_vs_random: {'index better': 30}
+
+E15 C_ins relabel_vs_random: {'relabel better': 30}
+
+E16 Manhattan winners: {'C_swap': 13, 'C_oropt': 9, 'C_2opt': 8}
+
+E16 median gap to best found (%)
+var       C_2opt   C_ins  C_oropt  C_swap  T_2opt   T_ins
+inst                                                     
+a280       152.7   128.6     82.2   198.2   155.5   122.9
+berlin52     6.2    16.4     15.3    34.5     4.6    15.2
+bier127      8.3    29.8     17.1    60.0     8.6    26.2
+ch150       23.9    41.8     28.0    90.9    22.3    39.2
+d1291      932.0   989.5    988.8   617.5   931.3   987.8
+d493       242.1   167.8    158.6   159.2   243.2   169.0
+eil51        7.4    18.6     14.8    33.9     5.7    15.9
+fl1400    1386.4  1867.3   1439.9  1416.6  1389.7  1845.7
+kroA100      6.7    42.5     21.6    89.9     7.1    38.8
+kroA200     71.2    65.4     41.9   128.3    72.4    73.4
+lin318     202.9   150.9    106.4   198.8   205.9   148.6
+nrw1379    610.3   676.0    657.7   414.3   607.9   675.1
+p654       731.1  1011.1    652.6   957.2   745.3   996.7
+pcb1173    640.4   673.4    679.1   422.4   637.1   675.3
+pr1002     591.7   593.9    618.0   403.5   593.2   600.9
+pr152       27.3   105.0     58.5   212.2    27.9   114.3
+pr226      136.3   216.0    109.1   375.5   141.8   197.2
+pr299      181.1   142.0     99.4   202.7   185.8   142.1
+pr439      324.0   238.6    191.0   260.6   326.7   239.9
+rat195      57.4    56.6     35.9   106.4    55.9    50.3
+rat575     298.3   236.6    222.5   203.5   298.9   243.2
+rat783     412.2   382.4    397.7   276.5   413.7   391.2
+rl1304     980.0  1041.5   1042.3   652.1   980.3  1055.6
+rl1323     914.0   989.9    984.1   619.3   916.2   996.1
+st70         7.4    32.0     19.5    62.3     5.6    24.1
+u1060      639.4   682.6    667.9   460.5   641.3   691.4
+u1432      676.1   749.2    735.8   460.4   675.6   759.2
+u574       357.2   277.6    267.4   234.7   360.2   280.1
+u724       439.9   386.5    399.8   294.0   441.0   393.5
+vm1084     803.8   846.3    848.5   571.6   803.5   857.5
+
+E16 accept-ties vs strict (2opt): {'tie': 29, 'T_2opt better': 1}
+
+E16 accept-ties vs strict (ins): {'tie': 29, 'T_ins better': 1}
+
+Landscape medians by distance and move
+                corr_len_over_n    fdc  overlap_best  pair_overlap
+dist     move                                                     
+euc      2opt             0.484  0.453         0.621         0.591
+         ins              0.329  0.524         0.546         0.525
+         oropt            0.327  0.439         0.466         0.448
+         swap             0.246  0.197         0.248         0.245
+explicit 2opt             0.161  0.300         0.118         0.098
+         ins              0.319  0.338         0.347         0.310
+         oropt            0.310  0.379         0.334         0.311
+         swap             0.243  0.278         0.210         0.187
+man      2opt             0.483  0.456         0.586         0.556
+         ins              0.326  0.540         0.394         0.367
+         oropt            0.324  0.432         0.411         0.392
+         swap             0.245  0.297         0.162         0.156
+
+E1R vs E1 winner (lowest mean, 4 original moves, 2-opt = reversion): same on 30/30
+
+E1R EM/C median-gap ratio by move
+        k  n_min  n_max  ratio_min  ratio_median  ratio_max
+move                                                       
+2opt   30     51   1432       1.41          2.04      13.55
+ins    30     51   1432       0.86          1.98       2.55
+oropt  30     51   1432       1.11          1.88       3.11
+rev    30     51   1432       1.30          2.05      14.46
+swap   30     51   1432       0.92          2.11       3.19
+
+E16 vs E1R winner (median gap, 4 moves): same on 29/30
+
+E16 accept ties vs strict
+move  k  ties_variant_better  tie  strict_better  median_rel_diff_pct
+2opt 30                    1   29              0             0.217257
+ ins 30                    1   29              0             0.154897
+
+E15 start-type pairs (paired Wilcoxon, Holm)
+   move       a       b  k  a_better  ties  b_better  median_ratio_b_over_a
+ C_swap   index relabel  4         4     0         0               1.243957
+ C_swap   index shuffle  5         5     0         0               1.254323
+ C_swap relabel shuffle  4         0     4         0               1.002860
+ C_swap   index  random  5         5     0         0               2.811935
+ C_swap relabel  random  4         4     0         0               2.267878
+ C_swap shuffle  random 30        30     0         0               2.046364
+  C_ins   index relabel 30        22     8         0               1.198953
+  C_ins   index shuffle 30        24     6         0               1.213300
+  C_ins relabel shuffle 30         2    28         0               1.009883
+  C_ins   index  random 30        30     0         0               2.874291
+  C_ins relabel  random 30        30     0         0               2.384387
+  C_ins shuffle  random 30        29     1         0               2.356758
+ C_2opt   index relabel 30        22     8         0               1.511536
+ C_2opt   index shuffle 30        23     7         0               1.530393
+ C_2opt relabel shuffle 30         0    30         0               1.011072
+ C_2opt   index  random 30        28     2         0               2.719254
+ C_2opt relabel  random 30        27     3         0               1.712989
+ C_2opt shuffle  random 30        27     3         0               1.691821
+C_oropt   index relabel  4         4     0         0               2.318670
+C_oropt   index shuffle  5         5     0         0               2.286297
+C_oropt relabel shuffle  4         0     4         0               1.013964
+C_oropt   index  random  5         5     0         0               4.903632
+C_oropt relabel  random  4         4     0         0               2.079318
+C_oropt shuffle  random 30        28     2         0               1.990288
+
+Landscape euc: slope 0.356; top residuals p654 +1.04, fl1400 +1.04, pr226 +0.61, pr152 +0.49, rl1304 +0.08
+
+Landscape man: slope 0.424; top residuals p654 +1.00, fl1400 +0.75, pr226 +0.56, pr152 +0.39, rl1304 +0.11
